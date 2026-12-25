@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Agiphi Prediction Market Research: Empirical Calibration and Execution Microstructure Harness"
+message: "If you use this empirical harness or calibration benchmark in academic or industry work, please cite it as below."
+type: software
+authors:
+  - family-names: Agi
+    given-names: "Precious O."
+    affiliation: "Agiphi, Inc."
+    email: "contact@agiphi.com"
+repository-code: "https://github.com/Agiphi-Inc/prediction-market-research"
+url: "https://agiphi.com/research"
+date-released: "2026-12-25"
+license: MIT
+keywords:
+  - prediction-markets
+  - market-microstructure
+  - kalshi
+  - polymarket
+  - calibration
+  - event-contracts
+  - quantitative-finance
