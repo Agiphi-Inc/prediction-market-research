@@ -6,7 +6,7 @@ Polymarket (public CLOB) into SQLite using Python's standard library only.
     # Local 3-tick smoke test (dry verification before pre-registration):
     python -m pmresearch.recorder data/smoke.db --interval 5 --max-ticks 3
 
-    # Pre-registered 30-day forward window (Agiphi Research WP02):
+    # Pre-registered 30-day forward window (AsPredicted #334,051, Dec 26, 2026):
     python -m pmresearch.recorder data/wp02_l2.db \
         --interval 5 \
         --start-utc 2027-01-01T00:00:00Z \
