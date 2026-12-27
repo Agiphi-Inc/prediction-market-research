@@ -39,9 +39,6 @@ preferred-citation:
       value: "10.5281/zenodo.25629058"
       description: "Zenodo permanent DOI"
     - type: url
-      value: "https://osf.io/preprints/socarxiv/eg3r6_v1"
-      description: "SocArXiv preprint (OSF)"
-    - type: url
       value: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7866038"
       description: "SSRN Working Paper (Abstract ID 7866038)"
     - type: url
